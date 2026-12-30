@@ -8,11 +8,11 @@ CausalSepsis is a local demonstration of an ICU sepsis-risk monitoring interface
 
 ### ICU ward overview
 
-![CausalSepsis ICU ward overview](docs/images/ward-overview.png)
+[![CausalSepsis ICU ward overview](docs/images/ward-overview.png)](docs/images/ward-overview.png)
 
 ### Model explainability
 
-![CausalSepsis model explainability view](docs/images/model-explainability.png)
+[![CausalSepsis model explainability view](docs/images/model-explainability.png)](docs/images/model-explainability.png)
 
 Screenshots show the demonstration interface and may contain illustrative metrics and patient identifiers.
 
