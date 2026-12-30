@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific local files
+.env.*
+!.env.example
+.runtime-venv/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
