@@ -1,8 +1,17 @@
 # CausalSepsis — Real-Time Clinical Risk Prediction System
 
-CausalSepsis is a local demonstration of an ICU sepsis-risk monitoring interface with a React frontend and a FastAPI backend. It brings together patient telemetry views, risk estimates, causal graphs, uncertainty intervals, and counterfactual intervention simulations.
+CausalSepsis is an end-to-end clinical risk-monitoring demo that combines real-time patient telemetry, explainable sepsis-risk predictions, causal discovery, and counterfactual intervention simulations. Built with React, Vite, FastAPI, Python, and machine-learning libraries, it provides an interactive dashboard for exploring ICU patient risk, vital-sign trends, uncertainty, and model-generated recommendations.
+
+The project demonstrates how predictive analytics and causal reasoning can be presented in a practical clinical interface. It includes a React-based monitoring dashboard, a REST API for patient and intervention data, and an experimental Python backend for data processing and risk modeling.
 
 > **Important:** This is a research/demo application, not a medical device. Its sample data and model outputs are illustrative and must not be used to diagnose, treat, or make decisions about patients.
+
+## Technology Stack
+
+- **Frontend:** React, Vite, Chart.js, Recharts, Bootstrap, and Framer Motion
+- **Backend:** FastAPI and Uvicorn
+- **Data and ML:** Python, NumPy, pandas, scikit-learn, XGBoost, PyTorch, SHAP, and MLflow
+- **Causal Analysis:** NetworkX, SciPy, and counterfactual intervention simulations
 
 ## Screenshots
 
